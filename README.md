@@ -171,7 +171,7 @@ _Active dev tooling on this account — featured cards land here as each repo go
 <div align="center">
 
 <!-- FIXED: simpler URL without custom color params -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=indiancybersecz&theme=github-compact&hide_border=true" alt="indiancybersecz's Contribution Graph" width="92%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=indiancybersecz&theme=github-compact&hide_border=true" alt="esy's Contribution Graph" width="92%"/>
 
 </div>
 
@@ -180,7 +180,7 @@ _Active dev tooling on this account — featured cards land here as each repo go
 <div align="center">
 
 <!-- FIXED: simpler visitor counter URL -->
-<img src="https://komarev.com/ghpvc/?username=indiancybersecz&label=Profile%20visitors&labelColor=0d1117&color=00e5a0&logo=github&logoColor=white&style=for-the-badge" alt="Profile visitors" />
+<img src="https://komarev.com/ghpvc/?username=e2sy&label=Profile%20visitors&labelColor=0d1117&color=00e5a0&logo=github&logoColor=white&style=for-the-badge" alt="Profile visitors" />
 
 <br/><br/>
 
