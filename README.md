@@ -171,7 +171,7 @@ _Active dev tooling on this account — featured cards land here as each repo go
 <div align="center">
 
 <!-- FIXED: simpler URL without custom color params -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=indiancybersecz&theme=github-compact&hide_border=true" alt="esy's Contribution Graph" width="92%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=e2sy&theme=github-compact&hide_border=true" alt="e2sy's Contribution Graph" width="92%"/>
 
 </div>
 
