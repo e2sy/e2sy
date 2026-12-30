@@ -10,10 +10,10 @@
 
 <p align="center">
   <a href="https://github.com/e2sy?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-00E5A0?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub repositories" /></a>
-  <a href="https://x.com/mayankbhaskarr"><img src="https://img.shields.io/badge/X-@mayankbhaskarr-8FD9C0?style=flat-square&logo=x&logoColor=white&labelColor=0d1117" alt="X" /></a>
+  <a href="https://x.com/mayankbhaskarrr"><img src="https://img.shields.io/badge/X-@mayankbhaskarrr-8FD9C0?style=flat-square&logo=x&logoColor=white&labelColor=0d1117" alt="X" /></a>
   <a href="https://t.me/ExploitArc"><img src="https://img.shields.io/badge/Telegram-@ExploitArc-8FD9C0?style=flat-square&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram" /></a>
   <a href="https://www.youtube.com/@mayankforge"><img src="https://img.shields.io/badge/YouTube-@mayankforge-8FD9C0?style=flat-square&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube" /></a>
-  <a href="https://discord.gg/Z9RTRuZVQ"><img src="https://img.shields.io/badge/Discord-Join-8FD9C0?style=flat-square&logo=discord&logoColor=white&labelColor=0d1117" alt="Discord" /></a>
+  <a href="https://discord.gg/b3dtm7jNN"><img src="https://img.shields.io/badge/Discord-Join-8FD9C0?style=flat-square&logo=discord&logoColor=white&labelColor=0d1117" alt="Discord" /></a>
   <a href="mailto:indiancybersecz@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-8FD9C0?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
 </p>
 
