@@ -144,7 +144,7 @@ currently_shipping: hearth v0.7.x hardening · arcode Linux fixes and desktop th
 currently_learning: Rust async patterns · MCP server protocol · RAG evaluation
 currently_exploring: AI red-teaming tooling · local-first LLM routers · indie OSS
 open_to: collaborations on AI tooling · OSS contributions · indie dev partnerships
-last_updated: 2026-12-30
+last_updated: 2027-1-1
 ```
 
 ## 📊 GitHub Activity
